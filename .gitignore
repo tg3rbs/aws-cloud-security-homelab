@@ -1,0 +1,28 @@
+# Credentials and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.tfvars
+*.tfvars.json
+credentials
+.aws/
+.vault_pass
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Python
+__pycache__/
+.venv/
+*.pyc
+
+# Logs and raw captures
+*.log
+*.pcap
+*.pcapng
